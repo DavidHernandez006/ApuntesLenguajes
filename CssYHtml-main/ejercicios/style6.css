@@ -1,0 +1,21 @@
+
+.contenedor{
+    background-position: center;
+    background-color: rgb(3, 3, 33);
+    display: flex;
+    width: 400px;
+    padding: 30px;
+    border-radius: 10%;
+    border: 2px solid rgb(0, 0, 0);
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.informacion{
+    color: white;
+    text-align: left;
+    font-size: 1rem;
+}
+@keyframes animacionGirar{
+
+}
