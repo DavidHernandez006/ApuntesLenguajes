@@ -1,0 +1,43 @@
+<<<<<<< HEAD
+Los datos son:
+
+Nombre: David
+Apellido: Hernandez
+----------
+Nombre: Jose
+Apellido: Carrascal
+----------
+Nombre: Juan
+Apellido: Ramirez
+----------
+Nombre: Camila
+Apellido: Perez
+----------
+Nombre: Roberto
+Apellido: Bernal
+----------
+Nombre: Lucas
+Apellido: Falcao
+----------
+=======
+Los datos son:
+
+Nombre: David
+Apellido: Hernandez
+----------
+Nombre: Jose
+Apellido: Carrascal
+----------
+Nombre: Juan
+Apellido: Ramirez
+----------
+Nombre: Camila
+Apellido: Perez
+----------
+Nombre: Roberto
+Apellido: Bernal
+----------
+Nombre: Lucas
+Apellido: Falcao
+----------
+>>>>>>> 813decbeb85458f1013f312a26d7becb28997b6a
