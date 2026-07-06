@@ -8,7 +8,7 @@ with open ("archivos\\gfdg.txt","w", encoding="UTF-8") as archivo:
 with open ("archivos\\gfdg.txt","w", encoding="UTF-8") as archivo:
     archivo.writelines(["P de colombia\n","M de millos"])
     
-
+    
 with open ("archivos\\gfdg.txt","w", encoding="UTF-8") as archivoo:
     for i in range (5):
 =======

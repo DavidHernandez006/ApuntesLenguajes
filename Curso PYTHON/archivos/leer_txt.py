@@ -6,7 +6,7 @@ print(archivos)
 archivo.close()
 
 with open("archivos\\gfdg.txt",encoding="UTF-8") as archivito :
-=======
+======= 
 archivo = open("archivos\\gfdg.txt",encoding="UTF-8")
 archivos= archivo.read()
 print(archivos)
